@@ -1,0 +1,15 @@
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+envirosense_c8t6\queue.o: F:\MDK5\ARM\ARMCC\Bin\..\include\stdlib.h
+envirosense_c8t6\queue.o: F:\MDK5\ARM\ARMCC\Bin\..\include\string.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+envirosense_c8t6\queue.o: F:\MDK5\ARM\ARMCC\Bin\..\include\stddef.h
+envirosense_c8t6\queue.o: F:\MDK5\ARM\ARMCC\Bin\..\include\stdint.h
+envirosense_c8t6\queue.o: ../Core/Inc/FreeRTOSConfig.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+envirosense_c8t6\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

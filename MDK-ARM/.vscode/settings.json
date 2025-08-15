@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "key.h": "c",
+        "ssd1306.h": "c",
+        "key_task.h": "c",
+        "oled_task.h": "c",
+        "cmsis_os.h": "c",
+        "key_app.h": "c",
+        "stdbool.h": "c",
+        "stdint.h": "c",
+        "main.h": "c"
+    }
+}

@@ -1,0 +1,15 @@
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+envirosense_c8t6\event_groups.o: F:\MDK5\ARM\ARMCC\Bin\..\include\stdlib.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+envirosense_c8t6\event_groups.o: F:\MDK5\ARM\ARMCC\Bin\..\include\stddef.h
+envirosense_c8t6\event_groups.o: F:\MDK5\ARM\ARMCC\Bin\..\include\stdint.h
+envirosense_c8t6\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+envirosense_c8t6\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
